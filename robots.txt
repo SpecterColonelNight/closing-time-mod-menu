@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spectercolonelnight.github.io/closing-time-mod-menu/sitemap.xml
